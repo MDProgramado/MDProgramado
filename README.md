@@ -1,71 +1,84 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=00f0ff&height=120&section=header&text=⚡%20Maicon%20Douglas%20⚡&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=35"/>
+  <img src="https://capsule-render.vercel.app/api?type=soft&color=0B1220&height=130&section=header&text=Maicon%20Douglas&fontSize=42&fontColor=00F0FF&fontAlignY=42&desc=Back-end%20em%20Java%20e%20Python&descSize=18&descAlignY=72" width="100%" alt="Maicon Douglas, back-end em Java e Python">
 </p>
 
+Desenvolvo back-end em **Java** e **Python**, com front-end em **Next.js e TypeScript**. Começo pela regra de negócio,
+escrevo os testes e levo até o deploy.
 
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=22&duration=3000&pause=1000&color=00F0FF&center=true&vCenter=true&width=900&lines=⚡+Full+Stack+Developer;⚛+React+%7C+🟦+Next.js+%7C+🔷+TypeScript;🐍+Python+%7C+🌿+TkInter+%7C+🛠️+Java%7C+SpringBoot;🐘+PostgreSQL+%7C+🐳+Docker+%7C+🔧+Git;🟨+HTML5+%7C+🟦+CSS3+%7C+🟨+JavaScript" alt="Typing Animation" />
-</p>
-
-
----
-
-## **🛠 Tecnologias e Habilidades**
-
-<div align="center">
-
-### **🧑‍💻 Linguagens de Programação**
-<div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin: 10px 0;">
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript">
-  <img src="https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=java&logoColor=white" alt="Java">
-</div>
-
-### **🌐 Front-end**
-<div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin: 10px 0;">
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5">
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3">
-  <img src="https://img.shields.io/badge/jQuery-0769AD?style=for-the-badge&logo=jquery&logoColor=white" alt="jQuery">
-  <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white" alt="Bootstrap">
-  <img src="https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white" alt="Angular">
-</div>
-
-### **🔧 Ferramentas e Plataformas**
-<div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin: 10px 0;">
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js">
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL">
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git">
-  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white" alt="VS Code">
-  <img src="https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="Windows">
-  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" alt="Firebase">
-</div>
-
-</div>
-
----
-
-## **📊 Estatísticas do GitHub**
-
-<div align="center">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=MDProgramado&show_icons=true&theme=algolia&include_all_commits=true&count_private=true&hide_border=true"/>
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MDProgramado&layout=compact&langs_count=7&theme=algolia&hide_border=true"/>
-  <img height="165em" src="https://github-readme-streak-stats.herokuapp.com/?user=MDProgramado&theme=algolia&hide_border=true"/>
-</div>
-
----
+Sou Tech Lead na TITAN, empresa júnior da UFBA. Curso Ciência e Tecnologia na UFBA, com ênfase em Computação, e
+Desenvolvimento de Sistemas no SENAI.
 
 
-## **📞 Contatos**
 
-<div align="center" style="display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin: 10px 0;">
-  <a href="mailto:maicondouglas_071@outlook.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail">
-  </a>
-  <a href="https://www.linkedin.com/in/maicon-douglas-1a4718351/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
-  </a>
-</div>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/maicon-douglas-1a4718351/)
+[![E-mail](https://img.shields.io/badge/E--mail-1F2937?style=for-the-badge)](mailto:maicondouglas_071@outlook.com)
 
----
+## Projetos
 
+### [Controle Financeiro](https://github.com/MDProgramado/controle_gastos-)
 
+Finanças de várias empresas com saldo que bate ao centavo, sem que um usuário veja os dados de outro.
+
+- **Decisão:** o isolamento virou teste. Se uma consulta financeira esquecer o filtro de usuário, o build falha.
+- **Prova:** 743 testes na API e IA com 95% de acerto em uma avaliação de 40 casos.
+
+`Java 21` `Spring Boot` `PostgreSQL` `Next.js`
+
+### [Agente de Marketing](https://github.com/MDProgramado/agente-marketing-ia)
+
+Encontra promoções na Shopee e no Mercado Livre e publica no grupo certo do Telegram e do WhatsApp.
+
+- **Decisão:** a IA nunca define preço, desconto ou link. Desconto só aparece com queda real no histórico de preços.
+- **Prova:** 1.236 testes, rodando a cada push.
+
+`Python` `FastAPI` `SQLAlchemy` `Docker`
+
+### [ObraFlow](https://github.com/MDProgramado/obraflow)
+
+Compras da construção civil aprovadas pela pessoa certa, na ordem certa.
+
+- **Decisão:** o PostgreSQL recusa faixas de aprovação sobrepostas, mesmo com dois administradores salvando ao mesmo
+  tempo.
+- **Prova:** 153 testes no back-end e 32 de ponta a ponta, com a arquitetura hexagonal verificada por teste.
+
+`Java 17` `Spring Boot` `PostgreSQL` `Next.js`
+
+### [Agente de WhatsApp](https://github.com/MDProgramado/agente_ia_whatsapp)
+
+Conversa com empresas em prospecção e chama uma pessoa quando o assunto é preço ou reunião.
+
+- **Decisão:** toda mensagem passa por um filtro em código, porque o envio existe em um único ponto do sistema.
+- **Prova:** 598 testes, incluindo um que falha se surgir outro caminho de envio.
+
+`Node.js` `TypeScript` `PostgreSQL`
+
+### [Gerador de Certificados](https://github.com/MDProgramado/automacao_certificado)
+
+Lê a planilha de inscritos de um evento e gera um PDF por participante, com conferência antes do lote.
+
+- **Prova:** usado para emitir certificados reais do projeto Educação Química em Debate, da UFBA.
+
+`Python` `pandas` `PyMuPDF`
+
+## Tecnologias
+
+**Back-end**<br>
+![Java](https://img.shields.io/badge/Java-1F2937?style=flat-square&logo=openjdk&logoColor=00F0FF)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-1F2937?style=flat-square&logo=springboot&logoColor=00F0FF)
+![Python](https://img.shields.io/badge/Python-1F2937?style=flat-square&logo=python&logoColor=00F0FF)
+![FastAPI](https://img.shields.io/badge/FastAPI-1F2937?style=flat-square&logo=fastapi&logoColor=00F0FF)
+![Node.js](https://img.shields.io/badge/Node.js-1F2937?style=flat-square&logo=nodedotjs&logoColor=00F0FF)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-1F2937?style=flat-square&logo=postgresql&logoColor=00F0FF)
+
+**Front-end**<br>
+![TypeScript](https://img.shields.io/badge/TypeScript-1F2937?style=flat-square&logo=typescript&logoColor=00F0FF)
+![React](https://img.shields.io/badge/React-1F2937?style=flat-square&logo=react&logoColor=00F0FF)
+![Next.js](https://img.shields.io/badge/Next.js-1F2937?style=flat-square&logo=nextdotjs&logoColor=00F0FF)
+![Angular](https://img.shields.io/badge/Angular-1F2937?style=flat-square&logo=angular&logoColor=00F0FF)
+
+**Testes e entrega**<br>
+![JUnit](https://img.shields.io/badge/JUnit-1F2937?style=flat-square&logo=junit5&logoColor=00F0FF)
+![pytest](https://img.shields.io/badge/pytest-1F2937?style=flat-square&logo=pytest&logoColor=00F0FF)
+![Vitest](https://img.shields.io/badge/Vitest-1F2937?style=flat-square&logo=vitest&logoColor=00F0FF)
+![Docker](https://img.shields.io/badge/Docker-1F2937?style=flat-square&logo=docker&logoColor=00F0FF)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-1F2937?style=flat-square&logo=githubactions&logoColor=00F0FF)
