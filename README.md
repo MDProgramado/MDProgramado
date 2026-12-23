@@ -11,6 +11,7 @@ Desenvolvimento de Sistemas no SENAI.
 
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/maicon-douglas-1a4718351/)
+[![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-1F2937?style=for-the-badge)](https://portifolio-azure-ten-57.vercel.app/)
 [![E-mail](https://img.shields.io/badge/E--mail-1F2937?style=for-the-badge)](mailto:maicondouglas_071@outlook.com)
 
 ## Projetos
@@ -20,7 +21,8 @@ Desenvolvimento de Sistemas no SENAI.
 Finanças de várias empresas com saldo que bate ao centavo, sem que um usuário veja os dados de outro.
 
 - **Decisão:** o isolamento virou teste. Se uma consulta financeira esquecer o filtro de usuário, o build falha.
-- **Prova:** 743 testes na API e IA com 95% de acerto em uma avaliação de 40 casos.
+- **Prova:** usado por 4 pessoas, com 6 extratos em PDF processados. 743 testes na API e IA com 95% de acerto em uma
+  avaliação de 40 casos.
 
 `Java 21` `Spring Boot` `PostgreSQL` `Next.js`
 
@@ -29,7 +31,7 @@ Finanças de várias empresas com saldo que bate ao centavo, sem que um usuário
 Encontra promoções na Shopee e no Mercado Livre e publica no grupo certo do Telegram e do WhatsApp.
 
 - **Decisão:** a IA nunca define preço, desconto ou link. Desconto só aparece com queda real no histórico de preços.
-- **Prova:** 1.236 testes, rodando a cada push.
+- **Prova:** em uso em 7 grupos do WhatsApp, com cerca de 210 membros cada. 1.236 testes, rodando a cada push.
 
 `Python` `FastAPI` `SQLAlchemy` `Docker`
 
@@ -39,16 +41,17 @@ Compras da construção civil aprovadas pela pessoa certa, na ordem certa.
 
 - **Decisão:** o PostgreSQL recusa faixas de aprovação sobrepostas, mesmo com dois administradores salvando ao mesmo
   tempo.
-- **Prova:** 153 testes no back-end e 32 de ponta a ponta, com a arquitetura hexagonal verificada por teste.
+- **Prova:** 151 testes no back-end e 32 de ponta a ponta, com a arquitetura hexagonal verificada por teste.
 
 `Java 17` `Spring Boot` `PostgreSQL` `Next.js`
 
-### [Agente de WhatsApp](https://github.com/MDProgramado/agente_ia_whatsapp)
+### [Agente de WhatsApp](https://github.com/MDProgramado/agente_ia_whatsapp) (protótipo)
 
-Conversa com empresas em prospecção e chama uma pessoa quando o assunto é preço ou reunião.
+Conversa com empresas em prospecção e chama uma pessoa quando o assunto é preço ou reunião. Ainda não foi usado com
+contatos reais.
 
 - **Decisão:** toda mensagem passa por um filtro em código, porque o envio existe em um único ponto do sistema.
-- **Prova:** 598 testes, incluindo um que falha se surgir outro caminho de envio.
+- **Prova:** 606 testes, incluindo um que falha se surgir outro caminho de envio.
 
 `Node.js` `TypeScript` `PostgreSQL`
 
@@ -56,7 +59,8 @@ Conversa com empresas em prospecção e chama uma pessoa quando o assunto é pre
 
 Lê a planilha de inscritos de um evento e gera um PDF por participante, com conferência antes do lote.
 
-- **Prova:** usado para emitir certificados reais do projeto Educação Química em Debate, da UFBA.
+- **Prova:** emitiu 50 certificados reais do projeto Educação Química em Debate, da UFBA. O trabalho caiu de cerca de
+  10 horas à mão para cerca de 5 minutos, já com o envio por e-mail.
 
 `Python` `pandas` `PyMuPDF`
 
