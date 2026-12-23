@@ -16,7 +16,7 @@ Desenvolvimento de Sistemas no SENAI.
 
 ## Projetos
 
-### [Controle Financeiro](https://github.com/MDProgramado/controle_gastos-)
+### [Controle Financeiro](https://github.com/MDProgramado/pluton-finance-ia)
 
 Finanças de várias empresas com saldo que bate ao centavo, sem que um usuário veja os dados de outro.
 
