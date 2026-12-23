@@ -21,7 +21,7 @@ Desenvolvimento de Sistemas no SENAI.
 Finanças de várias empresas com saldo que bate ao centavo, sem que um usuário veja os dados de outro.
 
 - **Decisão:** o isolamento virou teste. Se uma consulta financeira esquecer o filtro de usuário, o build falha.
-- **Prova:** usado por 4 pessoas, com 6 extratos em PDF processados. 743 testes na API e IA com 95% de acerto em uma
+- **Prova:** usado por 4 pessoas, com 6 extratos em PDF processados. 806 testes na API e IA com 95% de acerto em uma
   avaliação de 40 casos.
 
 `Java 21` `Spring Boot` `PostgreSQL` `Next.js`
